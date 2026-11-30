@@ -1,0 +1,9 @@
+{
+    "name": "sio/fitpulse",
+    "description": "TP 2FA - Espace adhérent FitPulse",
+    "require": {
+        "php": ">=8.2",
+        "robthree/twofactorauth": "^3.0",
+        "bacon/bacon-qr-code": "^3.0"
+    }
+}

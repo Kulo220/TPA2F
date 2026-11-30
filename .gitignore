@@ -1,0 +1,15 @@
+# Bibliothèques Composer : se réinstallent avec "composer install"
+/vendor/
+
+# Mails et SMS simulés : ils contiennent des codes de connexion
+/logs/*.log
+
+# Connexion à la base (identifiants propres à chaque PC)
+/db.php
+
+# Fichiers d'éditeur et du système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.vs/
